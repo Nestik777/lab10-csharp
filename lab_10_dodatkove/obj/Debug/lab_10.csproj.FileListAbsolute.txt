@@ -1,0 +1,42 @@
+C:\Users\Mariia\Desktop\KPP\10\lab_10\obj\Debug\lab_10.csproj.AssemblyReference.cache
+C:\Users\Mariia\Desktop\KPP\10\lab_10\obj\Debug\lab_10.Form1.resources
+C:\Users\Mariia\Desktop\KPP\10\lab_10\obj\Debug\lab_10.Properties.Resources.resources
+C:\Users\Mariia\Desktop\KPP\10\lab_10\obj\Debug\lab_10.csproj.GenerateResource.cache
+C:\Users\Mariia\Desktop\KPP\10\lab_10\obj\Debug\lab_10.csproj.CoreCompileInputs.cache
+C:\Users\Mariia\Desktop\KPP\10\lab_10\bin\Debug\lab_10.exe.config
+C:\Users\Mariia\Desktop\KPP\10\lab_10\bin\Debug\lab_10.exe
+C:\Users\Mariia\Desktop\KPP\10\lab_10\bin\Debug\lab_10.pdb
+C:\Users\Mariia\Desktop\KPP\10\lab_10\obj\Debug\lab_10.exe
+C:\Users\Mariia\Desktop\KPP\10\lab_10\obj\Debug\lab_10.pdb
+C:\Users\Mariia\Desktop\KPP\10\lab_10\obj\Debug\lab_10.exe.config
+C:\Users\Mariia\Desktop\KPP\10\lab_10 - Copy\bin\Debug\lab_10.exe.config
+C:\Users\Mariia\Desktop\KPP\10\lab_10 - Copy\bin\Debug\lab_10.exe
+C:\Users\Mariia\Desktop\KPP\10\lab_10 - Copy\bin\Debug\lab_10.pdb
+C:\Users\Mariia\Desktop\KPP\10\lab_10 - Copy\obj\Debug\lab_10.csproj.AssemblyReference.cache
+C:\Users\Mariia\Desktop\KPP\10\lab_10 - Copy\obj\Debug\lab_10.Form1.resources
+C:\Users\Mariia\Desktop\KPP\10\lab_10 - Copy\obj\Debug\lab_10.Properties.Resources.resources
+C:\Users\Mariia\Desktop\KPP\10\lab_10 - Copy\obj\Debug\lab_10.csproj.GenerateResource.cache
+C:\Users\Mariia\Desktop\KPP\10\lab_10 - Copy\obj\Debug\lab_10.csproj.CoreCompileInputs.cache
+C:\Users\Mariia\Desktop\KPP\10\lab_10 - Copy\obj\Debug\lab_10.exe
+C:\Users\Mariia\Desktop\KPP\10\lab_10 - Copy\obj\Debug\lab_10.pdb
+C:\Users\Mariia\Desktop\KPP\10\lab_10_add\bin\Debug\lab_10.exe.config
+C:\Users\Mariia\Desktop\KPP\10\lab_10_add\bin\Debug\lab_10.exe
+C:\Users\Mariia\Desktop\KPP\10\lab_10_add\bin\Debug\lab_10.pdb
+C:\Users\Mariia\Desktop\KPP\10\lab_10_add\obj\Debug\lab_10.csproj.AssemblyReference.cache
+C:\Users\Mariia\Desktop\KPP\10\lab_10_add\obj\Debug\lab_10.exe.config
+C:\Users\Mariia\Desktop\KPP\10\lab_10_add\obj\Debug\lab_10.Form1.resources
+C:\Users\Mariia\Desktop\KPP\10\lab_10_add\obj\Debug\lab_10.Properties.Resources.resources
+C:\Users\Mariia\Desktop\KPP\10\lab_10_add\obj\Debug\lab_10.csproj.GenerateResource.cache
+C:\Users\Mariia\Desktop\KPP\10\lab_10_add\obj\Debug\lab_10.csproj.CoreCompileInputs.cache
+C:\Users\Mariia\Desktop\KPP\10\lab_10_add\obj\Debug\lab_10.exe
+C:\Users\Mariia\Desktop\KPP\10\lab_10_add\obj\Debug\lab_10.pdb
+C:\laboratorni5semestr\KPP\10\lab_10_add\bin\Debug\lab_10.exe.config
+C:\laboratorni5semestr\KPP\10\lab_10_add\bin\Debug\lab_10.exe
+C:\laboratorni5semestr\KPP\10\lab_10_add\bin\Debug\lab_10.pdb
+C:\laboratorni5semestr\KPP\10\lab_10_add\obj\Debug\lab_10.csproj.AssemblyReference.cache
+C:\laboratorni5semestr\KPP\10\lab_10_add\obj\Debug\lab_10.Form1.resources
+C:\laboratorni5semestr\KPP\10\lab_10_add\obj\Debug\lab_10.Properties.Resources.resources
+C:\laboratorni5semestr\KPP\10\lab_10_add\obj\Debug\lab_10.csproj.GenerateResource.cache
+C:\laboratorni5semestr\KPP\10\lab_10_add\obj\Debug\lab_10.csproj.CoreCompileInputs.cache
+C:\laboratorni5semestr\KPP\10\lab_10_add\obj\Debug\lab_10.exe
+C:\laboratorni5semestr\KPP\10\lab_10_add\obj\Debug\lab_10.pdb
